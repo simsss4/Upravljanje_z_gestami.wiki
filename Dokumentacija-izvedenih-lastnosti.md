@@ -22,6 +22,6 @@
 # Nadgradnja spletnega vmesnika za povezavo na MQTT
 ## SCRUM-128 Nadgradnja spletnega vmesnika - podpora MQTT in dodatne funkcionalnosti
 ### Namen implementacije
-- Da lahko tudi spletni vmesnik pridružimo na enako omrežje in beremo realno-časovne rezultate backend pythobn skript
+- Da lahko tudi spletni vmesnik pridružimo na enako omrežje in beremo realno-časovne rezultate backend python skript
 ### Način implementacije
 - Ustvarjen mqtt.service.ts, ki se poveže na dano omrežje, subsriba na sporočila in te ustrezno opredeli
