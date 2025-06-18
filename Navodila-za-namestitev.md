@@ -33,4 +33,4 @@ V skriptah menjamo variable ZeroTierHostIP
 
 ### Zagon MQTT Broker-ja
 - zagon terminala kot administrator nato zagon s ustvarjeno konfiugracijo:
-- mosquitto -c "C:\Users\tergl\Desktop\School Repos\UI-projekt---Upravljanje-z-gestami\Končen_Projekt\Backend\mosquitto\config\mosquitto.conf" -v
+- mosquitto -c <pot do mosquitto.conf> -v
