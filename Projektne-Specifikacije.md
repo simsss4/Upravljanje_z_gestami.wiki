@@ -32,3 +32,6 @@ Projekt vključuje razvoj treh ločenih AI modelov, ki naslavljajo konkretne pot
 * nameščen mosquitto eclipse (https://mosquitto.org/download/)
 * Kamera ali vnaprej posneti videi
 * Vzpostavljeno ZeroTierVPN omrežje
+
+## Pomembno
+* zaradi OpenCV MediaPipe, ki je uporabljena za analizo gest, ne sme nobena pot vsebovati presledkov ali šumnikov
