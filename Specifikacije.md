@@ -20,10 +20,11 @@ Projekt vključuje razvoj treh ločenih AI modelov, ki naslavljajo konkretne pot
 * Zaznavanje in interpretacija ročnih gest v realnem času
 * Razvrščanje vremenskih pogojev iz kamere
 * Spremljanje obraza in prepoznava znakov utrujenosti
-* Enotna GUI vmesnik za prikaz rezultatov vseh treh modelov
+* Enotni GUI vmesnik za prikaz rezultatov vseh treh modelov
 * Simulacijsko okolje za testiranje modelov (npr. s posnetki ali preko kamere)
 
 ## Sistemske zahteve:
 * Python <= 3.12.2
 * OpenCV, TensorFlow/Keras, Mediapipe
 * Kamera ali vnaprej posneti videi
+* Vzpostavljeno ZeroTierVPN omrežje
