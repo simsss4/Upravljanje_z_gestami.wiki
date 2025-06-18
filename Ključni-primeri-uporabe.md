@@ -28,7 +28,7 @@ Korak 3: Uporabnik izbere zajem gest in prikaže gesto, po koncu izbere ustavi z
 
 Korak 4: Prikaz rezultata na armaturni plošči v spletnem vmesniku
 
-![image](https://github.com/user-attachments/assets/181fa26c-2c0e-4cf8-bc43-55c2a60e2c35)
+![image](https://github.com/user-attachments/assets/0dc19691-7814-4a8f-bb46-973dc2fb8254)
 
 # Primer 3: Uporabnik želi analizirati okolico vožnje
 Korak 1: Zagnati skripto analize okolja
