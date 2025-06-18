@@ -4,7 +4,8 @@ Korak 1: Nastaviti ustrezne IP-je v mqtt.servce.ts in v python skriptah
 ![image](https://github.com/user-attachments/assets/0b4e9db6-1445-49ce-ad83-cc2280944fd0)
 ![image](https://github.com/user-attachments/assets/d74ec7e1-9dc8-46e5-93c6-b616136048e6)
 
-Korak 2: zagon frontend-a s 'ng serve -o', odpreti devtools v brskalniku s F12 in premik v konzolo, če je MQTT connected je povezava vzpostavljena
+Korak 2: zagon frontend-a s 'ng serve -o', odpreti devtools v brskalniku s F12 in premik v konzolo, če je MQTT connected je povezava vzpostavljena.
+
 ![image](https://github.com/user-attachments/assets/43f14e13-b6c7-4baf-9b37-c185b29989dc)
 
 Korak 3: Zagnati backend s 'python merging_gui.py', če se po kliku na posamezen model ne izpiše opozorilo je povezava skript uspešna
