@@ -21,9 +21,14 @@ Korak 2: Uporabnik izbere željeno pod-skupino gest
 
 ![image](https://github.com/user-attachments/assets/514d5705-953e-4b5a-8676-e02c1001bdd0)
 
-Korak 3: Uporabnik izbere zajem gest in prikaže gesto, ki jo zajeme kamera
+Korak 3: Uporabnik izbere zajem gest in prikaže gesto, po koncu izbere ustavi zajem
+
+![image](https://github.com/user-attachments/assets/9f1b6063-6c75-476d-8cde-a5dd1b6f5828)
+
 
 Korak 4: Prikaz rezultata na armaturni plošči v spletnem vmesniku
+
+![image](https://github.com/user-attachments/assets/181fa26c-2c0e-4cf8-bc43-55c2a60e2c35)
 
 # Primer 3: Uporabnik želi analizirati okolico vožnje
 Korak 1: Zagnati skripto analize okolja
