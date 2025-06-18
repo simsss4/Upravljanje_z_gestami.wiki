@@ -26,5 +26,8 @@ Projekt vključuje razvoj treh ločenih AI modelov, ki naslavljajo konkretne pot
 ## Sistemske zahteve:
 * Python <= 3.12.2
 * OpenCV, TensorFlow/Keras, Mediapipe
+* Angular v20
+* Node.js >= 20
+* npm <= 10.9.1
 * Kamera ali vnaprej posneti videi
 * Vzpostavljeno ZeroTierVPN omrežje
