@@ -29,5 +29,6 @@ Projekt vključuje razvoj treh ločenih AI modelov, ki naslavljajo konkretne pot
 * Angular v20
 * Node.js >= 20
 * npm <= 10.9.1
+* nameščen mosquitto eclipse (https://mosquitto.org/download/)
 * Kamera ali vnaprej posneti videi
 * Vzpostavljeno ZeroTierVPN omrežje
