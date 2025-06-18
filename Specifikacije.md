@@ -11,9 +11,9 @@ izboljšanja varnosti, uporabniške izkušnje in odzivnosti sistema.
 
 # 1.2 Opis Rešitve
 Projekt vključuje razvoj treh ločenih AI modelov, ki naslavljajo konkretne potrebe:
-1. Model za upravljanje z gestami: Omogoča nadzor nad določenimi funkcijami vozila (npr. glasnost, sprejem klica, vklop/izklop luči) s pomočjo ročnih gest, zajetih preko kamere.
-2. Model za prepoznavo okoljskih razmer: Analizira sliko okolice in določi, ali je dan/noč in kakšno je vreme (sončno, deževno, megleno). To omogoča avtomatsko prilagajanje svetlobnega sistema in hitrosti.
-3. Model za zaznavanje utrujenosti voznika: Spremlja obrazne značilnosti voznika (npr. pogostost mežikanja, položaj glave) in opozarja ob znakih utrujenosti.
+1. **Model za upravljanje z gestami:** Omogoča nadzor nad določenimi funkcijami vozila (npr. upravljanje radia, upravljanje klime...) s pomočjo ročnih gest, zajetih preko kamere.
+2. **Model za prepoznavo okoljskih razmer:** Analizira sliko okolice in določi, ali je dan/noč in kakšno je vreme (sončno, deževno, megleno). To omogoča avtomatsko prilagajanje svetlobnega sistema in hitrosti.
+3. **Model za zaznavanje utrujenosti voznika:** Spremlja obrazne značilnosti voznika (npr. pogostost mežikanja, položaj glave) in opozarja ob znakih utrujenosti.
 
 # 1.3 Funkcionalne Zahteve Projekta
 ## Ključne funkcionalnosti:
