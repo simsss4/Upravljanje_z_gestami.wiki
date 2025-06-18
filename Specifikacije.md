@@ -5,9 +5,9 @@ izboljšanja varnosti, uporabniške izkušnje in odzivnosti sistema.
   * uporabniki ki potrebujejo pomožne funkcije, ki prepečujejo človeške napake in nesreče.
   * razvijalci avtomobilskih sistemov, ki iščejo AI rešitve za vključitev v sisteme za pomoč vozniku
 - Kakšne so njihove potrebe?
-* Upravljanje avtomobila brez fizičnega dotika (za udobje in varnost).
-* Samodejna prilagoditev vozila vremenskim in svetlobnim razmeram.
-* Opozorilo na voznikovo utrujenost, preden pride do kritične situacije.
+  * Upravljanje avtomobila brez fizičnega dotika (za udobje in varnost).
+  * Samodejna prilagoditev vozila vremenskim in svetlobnim razmeram.
+  * Opozorilo na voznikovo utrujenost, preden pride do kritične situacije.
 
 # 1.2 Opis Rešitve
 Projekt vključuje razvoj treh ločenih AI modelov, ki naslavljajo konkretne potrebe:
