@@ -20,8 +20,8 @@
 - menjava na IP ustvarjenega omrežja v Backend skriptah (detect_env_data, drowsiness_detector, gesture_control_gui)
 - menjava na IP ustvarjenega omrežja v Frontend (mqtt.serice.ts)
 ![image](https://github.com/user-attachments/assets/cfd68d19-c199-491e-8219-5be852b12ccc)
-Vzamemo tisti IP na katerem je zagnan Moquitto broker
 ![image](https://github.com/user-attachments/assets/c40c8083-b66b-46fa-b80d-fb63629699c7)
+Vzamemo tisti IP na katerem je zagnan Moquitto broker
 V skriptah menjamo variable ZeroTierHostIP
 ![image](https://github.com/user-attachments/assets/01dca834-ecdf-493c-9762-41ae74101c1d)
 
