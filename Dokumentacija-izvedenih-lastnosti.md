@@ -1,7 +1,7 @@
 # Implementacija skupnega GUI vmesnika, ki združuje vse AI skripte, ki smo jih ustvarili pri predmetu Umetna inteligenca
 ## SCRUM-125 Ustvarjanje skupne aplikacije GUI za 3 modele
 ### Namen implementacije
-- Da imamo eno vmesnik, preko katerega lahko uporabljamo posamezne naučene modele
+- Da imamo en vmesnik, preko katerega lahko uporabljamo posamezne naučene modele
 ### Način implementacije
 - Ustvarjen python GUI vmesnik kateri izvaja posamezne modele in vrača rezultate
 
